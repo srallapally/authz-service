@@ -1,0 +1,20 @@
+{
+  "name": "iga-auth-service",
+  "version": "0.1.0",
+  "description": "IGA Authorization Service — runtime scope evaluation and ES predicate compilation",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.17.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0",
+    "lru-cache": "^10.4.0",
+    "winston": "^3.17.0"
+  }
+}
